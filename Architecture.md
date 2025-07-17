@@ -24,9 +24,8 @@ flowchart TD
         ROUTER[🔀 Routage Intelligent]
         
         subgraph RAG_STRATEGIES[💡 Stratégies RAG]
-            RAG_GENERAL[📚 RAG Général<br/>Témoignages]
-            RAG_SYLLABUS[📖 Cours Spécifique<br/>Syllabus]
-            RAG_TOC[📋 Vue d'Ensemble<br/>TOC]
+            RAG_GENERAL[📚 RAG Général<br/>📖 Cours]
+            RAG_TOC[📋 Vue d'Ensemble<br/>TOC<br/>Syllabus]
             DIRECT[💭 Réponse Directe]
         end
         
@@ -61,7 +60,7 @@ flowchart TD
     CHAT --> API
     ADMIN --> API
     STATS --> MONITORING
-    SOURCES_UI --> SCRAPING
+    SOURCES_UI --> PDF_HANDLER
     SCRAPING_UI --> SCRAPING
     
     %% Connexions Backend
