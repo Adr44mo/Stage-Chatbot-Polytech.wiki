@@ -10,7 +10,7 @@ flowchart TD
   end
   D[Bloc Externe] --> A
   B --> C
-  C --> A
+  C --> D
 ```
 *Diagramme général de l'architecture du chatbot RAG*
 
