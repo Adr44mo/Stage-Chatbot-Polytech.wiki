@@ -12,8 +12,8 @@ flowchart TD
         CHAT[💬 Interface Chat]
         ADMIN[⚙️ Administration]
         STATS[📊 Statistiques]
-        SOURCES_UI[📁 Gestion Sources]
         SCRAPING_UI[🔍 Interface Scraping]
+        SOURCES_UI[📁 Gestion Sources]
     end
     
     %% Backend API
@@ -45,9 +45,9 @@ flowchart TD
     
     %% Stockage
     subgraph STORAGE[💾 Stockage]
-        CHROMADB[(🔍 ChromaDB<br/>Embeddings)]
         SQLITE[(📊 SQLite<br/>Logs & Stats)]
         FILES[(📁 Fichiers<br/>PDF & JSON)]
+        CHROMADB[(🔍 ChromaDB<br/>Embeddings)]
     end
     
     %% Connexions principales
