@@ -4,17 +4,6 @@
 
 ```mermaid
 flowchart TD
-  subgraph A[Bloc Parent]
-    B[Bloc Enfant 1]
-    C[Bloc Enfant 2]
-  end
-  D[Bloc Externe] --> A
-  B --> C
-  C --> D
-```
-
-```mermaid
-flowchart TD
     %% Utilisateur
     USER[👤 Utilisateur]
     
@@ -97,11 +86,11 @@ flowchart TD
     CORPUS_MGMT --> FILES
     
     %% Styles
-    classDef frontend fill:#3498db,stroke:#2980b9,stroke-width:2px,color:#fff
-    classDef backend fill:#e74c3c,stroke:#c0392b,stroke-width:2px,color:#fff
-    classDef sources fill:#f39c12,stroke:#e67e22,stroke-width:2px,color:#fff
-    classDef storage fill:#34495e,stroke:#2c3e50,stroke-width:2px,color:#fff
-    classDef rag fill:#9b59b6,stroke:#8e44ad,stroke-width:2px,color:#fff
+    classDef frontend fill:#e3f2fd,stroke:#90caf9,stroke-width:2px,color:#1976d2
+    classDef backend fill:#fce4ec,stroke:#f48fb1,stroke-width:2px,color:#c2185b
+    classDef sources fill:#fff3e0,stroke:#ffcc02,stroke-width:2px,color:#f57c00
+    classDef storage fill:#f3e5f5,stroke:#ce93d8,stroke-width:2px,color:#7b1fa2
+    classDef rag fill:#e8f5e8,stroke:#a5d6a7,stroke-width:2px,color:#388e3c
     
     class FRONTEND,CHAT,ADMIN,STATS,SOURCES_UI,SCRAPING_UI frontend
     class BACKEND,API,RAG_SYSTEM,INTENT,ROUTER,LLM,MONITORING backend
@@ -132,20 +121,6 @@ Le système est construit selon une architecture microservices avec les composan
 ![Frontend Architecture](images/frontend-diagram.png)
 *Architecture du frontend*
 
-## 🔄 Flux de Données
-
-```mermaid
-graph LR
-    A[Utilisateur] --> B[Frontend]
-    B --> C[API Gateway]
-    C --> D[Backend FastAPI]
-    D --> E[Base Vectorielle]
-    D --> F[LLM]
-    F --> D
-    D --> C
-    C --> B
-    B --> A
-```
 
 ## 📊 Diagramme de Séquence
 
@@ -159,20 +134,6 @@ graph LR
 ![Database Schema](images/database-schema.png)
 *Schéma de la base de données*
 
-### Structure des Documents
-
-```yaml
-Document:
-  id: string
-  title: string
-  content: string
-  embeddings: vector
-  metadata:
-    created_at: datetime
-    updated_at: datetime
-    file_type: string
-    source: string
-```
 
 ## 🛠️ Technologies Utilisées
 
@@ -189,76 +150,6 @@ Document:
 
 ![Deployment Diagram](images/deployment-diagram.png)
 *Architecture de déploiement*
-
-### Environnements
-
-- **Development** : Local avec Docker Compose
-- **Staging** : Kubernetes sur cloud
-- **Production** : Kubernetes avec load balancing
-
-## 🔒 Sécurité
-
-### Authentification
-- JWT tokens
-- OAuth 2.0
-- Rate limiting
-- CORS configuration
-
-### Chiffrement
-- HTTPS/TLS
-- Chiffrement des données sensibles
-- Hashage des mots de passe
-
-## 📈 Performance
-
-### Métriques Cibles
-- Temps de réponse : < 2s
-- Disponibilité : 99.9%
-- Throughput : 100 req/s
-
-### Optimisations
-- Cache Redis
-- Indexation vectorielle
-- Lazy loading
-- Pagination
-
-## 🔍 Monitoring
-
-![Monitoring Dashboard](images/monitoring-dashboard.png)
-*Dashboard de monitoring*
-
-### Outils
-- Prometheus
-- Grafana
-- ELK Stack
-- Sentry
-
-## 🔧 Configuration
-
-### Variables d'environnement
-```env
-# API Configuration
-API_HOST=localhost
-API_PORT=8000
-API_DEBUG=false
-
-# Database
-DATABASE_URL=postgresql://user:pass@localhost/db
-VECTOR_DB_URL=http://localhost:8001
-
-# LLM Configuration
-OPENAI_API_KEY=sk-...
-MODEL_NAME=gpt-4
-
-# Security
-SECRET_KEY=your-secret-key
-JWT_ALGORITHM=HS256
-```
-
-### Fichiers de configuration
-- `config/app.yaml` : Configuration principale
-- `config/database.yaml` : Configuration BDD
-- `config/llm.yaml` : Configuration LLM
 
 ## 📚 Documentation Technique
 
