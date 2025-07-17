@@ -2,7 +2,15 @@
 
 ## Vue d'ensemble
 
-![Architecture Overview](images/architecture-overview.png)
+```mermaid
+flowchart TD
+  subgraph A[Bloc Parent]
+    B[Bloc Enfant 1]
+    C[Bloc Enfant 2]
+  end
+  D[Bloc Externe] --> A
+  B --> C
+```
 *Diagramme général de l'architecture du chatbot RAG*
 
 Le système est construit selon une architecture microservices avec les composants suivants :
