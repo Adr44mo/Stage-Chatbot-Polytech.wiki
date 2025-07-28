@@ -35,7 +35,7 @@ scraping/
 ```mermaid
 graph TD
     A[Configuration YAML] --> B[Lecture sitemap.xml]
-    B --> C[Filtrage URLs (exclusions)]
+    B --> C[Filtrage URLs - exclusions]
     C --> D[Détection type contenu]
     D --> E{Type?}
     E -->|HTML| F[module_scrap_json]
