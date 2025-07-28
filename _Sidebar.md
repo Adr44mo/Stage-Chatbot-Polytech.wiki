@@ -4,29 +4,19 @@
 - [Accueil](Home)
 - [Installation](Installation)
 - [Configuration](Configuration)
-- [Premier Lancement](Premier-Lancement)
-
-## 🔧 Utilisation
-- [Guide Utilisateur](Guide-Utilisateur)
-- [API Documentation](API-Documentation)
-- [Exemples](Exemples)
-- [FAQ](FAQ)
 
 ## 🏗️ Développement
 - [Architecture](Architecture)
 - [Gestion des documents](Gestion-Documents)
     - [Vectorisation](Vectorisation)
 
-## 📊 Administration
-- [Monitoring](Monitoring)
-- [Maintenance](Maintenance)
-- [Sécurité](Securite)
-- [Backup](Backup)
-
-## 🐛 Support
-- [Troubleshooting](Troubleshooting)
-- [Logs](Logs)
-- [Contact](Contact)
+## Utilisation
+- [Administration](Administration)
+    - [Documents Manuels](Manuels)
+    - [Scraping](Scraping)
+    - [Maintenance](Maintenance)
+    - [Statistiques](Statistiques)
+- [Guide Utilisateur](Guide-Utilisateur)
 
 ---
-*Dernière mise à jour : 16 juillet 2025*
+*Dernière mise à jour : 31 juillet 2025*
