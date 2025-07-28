@@ -22,13 +22,13 @@ Vectorisation/
 
 ```mermaid
 graph TD
-    A[Chargement JSON normalisés] --> B[Vérification/normalisation (_ensure_polytech_structure)]
-    B --> C[Aplatissement métadonnées (_flatten_metadata)]
-    C --> D[Chunking intelligent (RecursiveCharacterTextSplitter)]
+    A[Chargement JSON normalisés] --> B[Vérification et normalisation]
+    B --> C[Aplatissement métadonnées]
+    C --> D[Chunking intelligent]
     D --> E[Enrichissement des chunks]
     E --> F[Déduplication (hash contenu)]
-    F --> G[Batching & insertion ChromaDB]
-    G --> H[Backup & permissions]
+    F --> G[Batching et insertion ChromaDB]
+    G --> H[Backup et permissions]
     H --> I[Activation dans llmm]
     
     S[Chargement syllabus] --> T[Chunking spécialisé syllabus]

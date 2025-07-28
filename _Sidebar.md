@@ -15,7 +15,7 @@
 ## 🏗️ Développement
 - [Architecture](Architecture)
 - [Gestion des documents](Gestion-Documents)
-    - [Vectorisation](Gestion-Documents/Vectorisation)
+    - [Vectorisation](Vectorisation)
 
 ## 📊 Administration
 - [Monitoring](Monitoring)
