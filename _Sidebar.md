@@ -14,9 +14,8 @@
 
 ## 🏗️ Développement
 - [Architecture](Architecture)
-- [Contribution](Contribution)
-- [Tests](Tests)
-- [Déploiement](Deploiement)
+- [Gestion des documents](Gestion-Documents)
+    - [Vectorisation](Gestion-Documents/Vectorisation)
 
 ## 📊 Administration
 - [Monitoring](Monitoring)
