@@ -26,7 +26,7 @@ graph TD
     B --> C[Aplatissement métadonnées]
     C --> D[Chunking intelligent]
     D --> E[Enrichissement des chunks]
-    E --> F[Déduplication (hash contenu)]
+    E --> F[Déduplication hash contenu]
     F --> G[Batching et insertion ChromaDB]
     G --> H[Backup et permissions]
     H --> I[Activation dans llmm]
