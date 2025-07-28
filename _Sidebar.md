@@ -1,19 +1,21 @@
-# 📚 Navigation
+# Navigation
 
-## 🚀 Démarrage Rapide
+## Démarrage Rapide
 - [Accueil](Home)
 - [Installation](Installation)
 - [Configuration](Configuration)
 
-## 🏗️ Développement
+## Développement
 - [Architecture](Architecture)
 - [Gestion des documents](Gestion-Documents)
+    - [Scraping](Scraping)
     - [Vectorisation](Vectorisation)
+
 
 ## Utilisation
 - [Administration](Administration)
     - [Documents Manuels](Manuels)
-    - [Scraping](Scraping)
+    - [Scraping](Scraping_Admin)
     - [Maintenance](Maintenance)
     - [Statistiques](Statistiques)
 - [Guide Utilisateur](Guide-Utilisateur)
