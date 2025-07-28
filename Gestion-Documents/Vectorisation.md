@@ -1,11 +1,18 @@
-# Vectorisation RAG 
+# Module de Vectorisation RAG - Documentation
 
 ## Objectif
-Préparer et indexer des documents structurés pour la recherche RAG (Retrieval Augmented Generation) :
+Préparer et indexer des documents st## Bonnes pratiques et recommandations
+- Traiter par batchs de 100 documents (BATCH_SIZE)
+- Toujours valider la qualité des chunks générés
+- Tracker les métriques de chunking et d'indexation
+- Implémenter la déduplication avant la mise en production
+- Utiliser le cache d'embeddings si possible
+- Vérifier les permissions d'écriture sur les dossiers
+- Sauvegarde automatique des anciens vectorstores (max 10) pour la recherche RAG (Retrieval Augmented Generation) :
 - Découpage intelligent en chunks (1500c, overlap 150)
 - Aplatissement et enrichissement des métadonnées
 - Stockage vectoriel dans ChromaDB
-- Déduplication, sauvegarde, monitoring, backup automatique
+- Déduplication, sauvegarde, monitoring, backup automatiqueisation RAG - Documentation
 
 ## Structure du module
 ```
@@ -22,13 +29,13 @@ Vectorisation/
 
 ```mermaid
 graph TD
-    A[Chargement JSON normalisés] --> B[Vérification et normalisation]
-    B --> C[Aplatissement métadonnées]
-    C --> D[Chunking intelligent]
+    A[Chargement JSON normalisés] --> B[Vérification/normalisation (_ensure_polytech_structure)]
+    B --> C[Aplatissement métadonnées (_flatten_metadata)]
+    C --> D[Chunking intelligent (RecursiveCharacterTextSplitter)]
     D --> E[Enrichissement des chunks]
-    E --> F[Déduplication hash contenu]
-    F --> G[Batching et insertion ChromaDB]
-    G --> H[Backup et permissions]
+    E --> F[Déduplication (hash contenu)]
+    F --> G[Batching & insertion ChromaDB]
+    G --> H[Backup & permissions]
     H --> I[Activation dans llmm]
     
     S[Chargement syllabus] --> T[Chunking spécialisé syllabus]
@@ -103,3 +110,4 @@ results = db.similarity_search(
 5. Nettoyage automatique des backups anciens
 
 ---
+*Documentation alignée sur vectorisation_chunk_dev.py (juillet 2025).*
