@@ -16,9 +16,6 @@
 ## Développement
 - [Architecture](Architecture)
 - [Gestion des documents](Gestion-Documents)
-    - [Scraping](Scraping)
-    - [Filler](Filler)
-    - [Vectorisation](Vectorisation)
 
 ---
 *Dernière mise à jour : 31 juillet 2025*
