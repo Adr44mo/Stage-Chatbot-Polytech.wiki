@@ -2,8 +2,7 @@
 
 ## Démarrage Rapide
 - [Accueil](Home)
-- [Installation](Installation)
-- [Configuration](Configuration)
+- [Installation](https://github.com/Adr44mo/Stage-Chatbot-Polytech/blob/main/DEPLOYMENT.md)
 
 ## Utilisation
 - [Guide Utilisateur](Guide-Utilisateur)
