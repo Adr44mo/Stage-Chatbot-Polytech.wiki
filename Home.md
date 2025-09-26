@@ -12,4 +12,5 @@ Bienvenue dans le wiki du projet Chatbot RAG intelligent pour Polytech Sorbonne.
 
 - **Repository Principal** : [GitHub](https://github.com/Adr44mo/Stage-Chatbot-Polytech)
 - **Documentation API** : [Swagger](http://localhost:8000/docs)
+- **Documentation Python** : [Pdoc](https://adr44mo.github.io/Stage-Chatbot-Polytech/index.html)
 - **Issues** : [GitHub Issues](https://github.com/Adr44mo/Stage-Chatbot-Polytech/issues)
